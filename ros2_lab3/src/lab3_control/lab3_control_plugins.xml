@@ -1,0 +1,12 @@
+<library path="lab3_control">
+  <class name="lab3_control/SimJointHardware"
+         type="lab3_control::SimJointHardware"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>Simulated single-joint hardware interface with acceleration limit and optional delays.</description>
+  </class>
+  <class name="lab3_control/PPositionController"
+         type="lab3_control::PPositionController"
+         base_class_type="controller_interface::ControllerInterface">
+    <description>Proportional position controller with optional velocity-based delay compensation.</description>
+  </class>
+</library>
